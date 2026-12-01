@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Library Management System</h1>
+  <p id="message"></p>
+
+  <section class="card">
+    <h2>Books</h2>
+    <form id="bookForm">
+      <input type="text" id="title" placeholder="Title">
+      <input type="text" id="author" placeholder="Author">
+      <input type="text" id="category" placeholder="Category">
+      <input type="number" id="copies" placeholder="Number of copies">
+      <button type="submit">Add Book</button>
+    </form>
+    <input type="text" id="search" placeholder="Search by title or author...">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>ID</th><th>Title</th><th>Author</th><th>Category</th><th>Available</th><th></th></tr></thead>
+        <tbody id="bookBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Members</h2>
+    <form id="memberForm">
+      <input type="text" id="memberName" placeholder="Member name">
+      <input type="text" id="memberEmail" placeholder="Email">
+      <button type="submit">Add Member</button>
+    </form>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Email</th><th></th></tr></thead>
+        <tbody id="memberBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Issue a Book</h2>
+    <form id="issueForm">
+      <select id="bookSelect"></select>
+      <select id="memberSelect"></select>
+      <button type="submit">Issue (14 days)</button>
+    </form>
+    <h2>Loans</h2>
+    <p class="note">Late return fine: Rs.5 per day after the due date.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>ID</th><th>Book</th><th>Member</th><th>Issued</th><th>Due</th><th>Returned</th><th>Fine</th><th></th></tr></thead>
+        <tbody id="loanBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
